@@ -97,4 +97,4 @@ Because no bundler or build step is required, serve the folder with any static H
 python -m http.server 8765
 ```
 
-Then open [http://localhost:8765](http://localhost:8765) in your browser.
+Then open [[http://localhost:8765](https://3d-wok-restaurant-website.vercel.app/)](https://3d-wok-restaurant-website.vercel.app/) in your browser.
