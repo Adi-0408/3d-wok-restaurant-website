@@ -602,7 +602,6 @@
     const tabsEl = document.getElementById("table-tabs");
     const listEl = document.getElementById("table-dish-list");
     const slotsEl = document.getElementById("custom-table-slots");
-    const emptyEl = document.getElementById("custom-table-empty");
     const ticketBody = document.getElementById("ticket-body");
     const ticketCount = document.getElementById("ticket-count");
     const ticketTotal = document.getElementById("ticket-total");
@@ -661,8 +660,6 @@
     Array.from(slotsEl.querySelectorAll(".dropped-dish")).forEach((el) => {
       if (!activeIds.has(el.dataset.id)) el.remove();
     });
-
-    emptyEl.hidden = entries.length > 0;
 
     let totalItems = 0;
     let totalPrice = 0;

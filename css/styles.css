@@ -1132,32 +1132,6 @@ a {
   overflow: hidden;
 }
 
-.custom-table-empty {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 40px;
-  font-size: 14px;
-  font-weight: 600;
-  color: rgba(60, 31, 16, 0.65);
-}
-
-.custom-table-empty span {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 24px;
-  height: 24px;
-  border-radius: 50%;
-  background: var(--crimson);
-  color: #fff;
-  margin: 0 4px;
-}
-
 .custom-table-slots {
   position: absolute;
   inset: 0;
