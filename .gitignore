@@ -1,0 +1,8 @@
+# Local reference material & OS artifacts
+_ref_repo/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/
+node_modules/
